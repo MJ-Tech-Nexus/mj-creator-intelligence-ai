@@ -1,0 +1,21 @@
+{
+  "name": "mj-creator-intelligence",
+  "version": "1.1.4",
+  "description": "One Skill. No Borders. A single Agent Skill for the full creator workflow: 20 intelligence modules and 331 documented capabilities covering creator profiles, ideas, audience, strategy, scripts, visuals, audio, editing, subtitles, localization, repurposing, metadata, rights, compliance, QA, approval-gated publishing, analytics and creator finance.",
+  "author": {
+    "name": "Manikandan J | Power of MJ"
+  },
+  "homepage": "https://github.com/MJ-Tech-Nexus/mj-creator-intelligence-ai",
+  "repository": "https://github.com/MJ-Tech-Nexus/mj-creator-intelligence-ai",
+  "license": "MIT",
+  "keywords": [
+    "creator",
+    "youtube",
+    "content-strategy",
+    "video",
+    "subtitles",
+    "localization",
+    "analytics",
+    "agent-skills"
+  ]
+}

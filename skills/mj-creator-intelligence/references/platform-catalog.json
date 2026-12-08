@@ -1,0 +1,754 @@
+{
+ "schema_version": "1.0",
+ "generated_on": "2026-12-08",
+ "purpose": "Entry points to official documentation per platform family. This file states no limits or rules: verify each needed fact at the source and record it in platform-registry.json with URL and date.",
+ "family_count": 18,
+ "platform_count": 36,
+ "families": [
+  {
+   "id": "long-form-video",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "YouTube",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.google.com/youtube/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developers.google.com/youtube",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Vimeo",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.vimeo.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Dailymotion",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://faq.dailymotion.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "short-form-video",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "TikTok",
+     "region": "global (availability varies by country)",
+     "official_docs": [
+      {
+       "url": "https://support.tiktok.com/",
+       "link_check": "unverified-from-test-network",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developers.tiktok.com/",
+       "link_check": "unverified-from-test-network",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Snapchat",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.snapchat.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visual-social",
+   "kind": "image",
+   "verify": [
+    "image dimensions and formats",
+    "carousel limits",
+    "caption and hashtag limits",
+    "alt text support",
+    "disclosure labels",
+    "scheduling",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "Instagram",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.instagram.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developers.facebook.com/docs/instagram-platform",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Pinterest",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.pinterest.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developers.pinterest.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "social-network",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "Facebook",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://www.facebook.com/help/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developers.facebook.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "microblog",
+   "kind": "text",
+   "verify": [
+    "post length limits",
+    "media attachment limits",
+    "link handling",
+    "disclosure labels",
+    "scheduling",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "X",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.x.com/",
+       "link_check": "reachable-refuses-bots",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://developer.x.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Threads",
+     "region": "global (availability varies)",
+     "official_docs": [
+      {
+       "url": "https://help.instagram.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Bluesky",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://bsky.social/about/support",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://docs.bsky.app/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "professional-network",
+   "kind": "text",
+   "verify": [
+    "post length limits",
+    "media attachment limits",
+    "link handling",
+    "disclosure labels",
+    "scheduling",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "LinkedIn",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://www.linkedin.com/help/linkedin",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://learn.microsoft.com/en-us/linkedin/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "live-streaming",
+   "kind": "live",
+   "verify": [
+    "ingest protocols and bitrate guidance",
+    "resolution and frame rate",
+    "moderation tools",
+    "VOD retention",
+    "monetization eligibility",
+    "content labels"
+   ],
+   "platforms": [
+    {
+     "name": "Twitch",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.twitch.tv/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://dev.twitch.tv/docs/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Kick",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.kick.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "kind": "audio",
+   "verify": [
+    "audio formats and loudness guidance",
+    "artwork specifications",
+    "episode metadata fields",
+    "RSS or upload requirements",
+    "explicit content flags",
+    "monetization eligibility"
+   ],
+   "platforms": [
+    {
+     "name": "Apple Podcasts",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://podcasters.apple.com/support",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Spotify for Creators",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.spotify.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "music-audio",
+   "kind": "audio",
+   "verify": [
+    "audio formats and loudness guidance",
+    "artwork specifications",
+    "episode metadata fields",
+    "RSS or upload requirements",
+    "explicit content flags",
+    "monetization eligibility"
+   ],
+   "platforms": [
+    {
+     "name": "SoundCloud",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.soundcloud.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newsletter-blog",
+   "kind": "text",
+   "verify": [
+    "post length limits",
+    "media attachment limits",
+    "link handling",
+    "disclosure labels",
+    "scheduling",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "Substack",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.substack.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Medium",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.medium.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "messaging-broadcast",
+   "kind": "community",
+   "verify": [
+    "post and message limits",
+    "moderation tools",
+    "bot and automation rules",
+    "disclosure rules",
+    "age requirements"
+   ],
+   "platforms": [
+    {
+     "name": "WhatsApp Channels",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://faq.whatsapp.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Telegram Channels",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://telegram.org/faq_channels",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://core.telegram.org/bots/api",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "community-forum",
+   "kind": "community",
+   "verify": [
+    "post and message limits",
+    "moderation tools",
+    "bot and automation rules",
+    "disclosure rules",
+    "age requirements"
+   ],
+   "platforms": [
+    {
+     "name": "Discord",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.discord.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://discord.com/developers/docs/intro",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Reddit",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.reddithelp.com/",
+       "link_check": "reachable-refuses-bots",
+       "checked_on": "2026-12-08"
+      },
+      {
+       "url": "https://www.redditinc.com/policies",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "membership-commerce",
+   "kind": "commerce",
+   "verify": [
+    "payout and fee terms",
+    "content rules for paid tiers",
+    "tax information requirements",
+    "disclosure rules"
+   ],
+   "platforms": [
+    {
+     "name": "Patreon",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.patreon.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Ko-fi",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://help.ko-fi.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china-ecosystem",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "Bilibili",
+     "region": "China",
+     "official_docs": [
+      {
+       "url": "https://www.bilibili.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Douyin",
+     "region": "China",
+     "official_docs": [
+      {
+       "url": "https://www.douyin.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india-regional",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "ShareChat",
+     "region": "India",
+     "official_docs": [
+      {
+       "url": "https://sharechat.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Moj",
+     "region": "India",
+     "official_docs": [
+      {
+       "url": "https://mojapp.in/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan-korea",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "LINE VOOM",
+     "region": "Japan, Thailand, Taiwan",
+     "official_docs": [
+      {
+       "url": "https://help.line.me/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Naver",
+     "region": "South Korea",
+     "official_docs": [
+      {
+       "url": "https://help.naver.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "niconico",
+     "region": "Japan",
+     "official_docs": [
+      {
+       "url": "https://qa.nicovideo.jp/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "russia-cis",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "VK",
+     "region": "Russia and CIS",
+     "official_docs": [
+      {
+       "url": "https://vk.com/support",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Rutube",
+     "region": "Russia",
+     "official_docs": [
+      {
+       "url": "https://rutube.ru/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enterprise-learning",
+   "kind": "video",
+   "verify": [
+    "upload formats and codecs",
+    "resolution and frame rate",
+    "aspect ratios per surface",
+    "duration limits",
+    "caption formats",
+    "title/description/tag limits",
+    "disclosure settings",
+    "made-for-kids designation",
+    "monetization eligibility",
+    "scheduling and premieres",
+    "official API scope"
+   ],
+   "platforms": [
+    {
+     "name": "Udemy",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.udemy.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "name": "Teachable",
+     "region": "global",
+     "official_docs": [
+      {
+       "url": "https://support.teachable.com/",
+       "link_check": "reachable",
+       "checked_on": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

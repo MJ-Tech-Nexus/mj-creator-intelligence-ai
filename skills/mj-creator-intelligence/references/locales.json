@@ -1,0 +1,42 @@
+{
+ "schema_version": "1.0",
+ "purpose": "Cultural Compass baseline conventions for formatting numbers, currency and dates. Common defaults only: confirm with a native reviewer before publication. Currency minor units follow ISO 4217.",
+ "locales": {
+  "en-US": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "MM/DD/YYYY", "currency": {"code": "USD", "symbol": "$", "position": "pre", "space": false, "minor_units": 2}}},
+  "en-GB": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "GBP", "symbol": "£", "position": "pre", "space": false, "minor_units": 2}}},
+  "en-IN": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "indian", "date": "DD/MM/YYYY", "currency": {"code": "INR", "symbol": "₹", "position": "pre", "space": false, "minor_units": 2}}, "note": "Lakh and crore grouping (12,34,567)."},
+  "hi-IN": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "indian", "date": "DD/MM/YYYY", "currency": {"code": "INR", "symbol": "₹", "position": "pre", "space": false, "minor_units": 2}}, "note": "Latin digits shown; Devanagari digits are sometimes preferred."},
+  "ta-IN": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "indian", "date": "DD/MM/YYYY", "currency": {"code": "INR", "symbol": "₹", "position": "pre", "space": false, "minor_units": 2}}},
+  "de-DE": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD.MM.YYYY", "currency": {"code": "EUR", "symbol": "€", "position": "post", "space": true, "minor_units": 2}}},
+  "fr-FR": {"direction": "ltr", "formats": {"decimal": ",", "group": " ", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "EUR", "symbol": "€", "position": "post", "space": true, "minor_units": 2}}, "note": "Group separator is a narrow no-break space."},
+  "es-ES": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "EUR", "symbol": "€", "position": "post", "space": true, "minor_units": 2}}, "note": "Four-digit numbers are often written without a group separator."},
+  "es-MX": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "MXN", "symbol": "$", "position": "pre", "space": false, "minor_units": 2}}},
+  "pt-BR": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "BRL", "symbol": "R$", "position": "pre", "space": true, "minor_units": 2}}},
+  "it-IT": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "EUR", "symbol": "€", "position": "post", "space": true, "minor_units": 2}}},
+  "nl-NL": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD-MM-YYYY", "currency": {"code": "EUR", "symbol": "€", "position": "pre", "space": true, "minor_units": 2}}},
+  "ru-RU": {"direction": "ltr", "formats": {"decimal": ",", "group": " ", "grouping": "standard", "date": "DD.MM.YYYY", "currency": {"code": "RUB", "symbol": "₽", "position": "post", "space": true, "minor_units": 2}}},
+  "pl-PL": {"direction": "ltr", "formats": {"decimal": ",", "group": " ", "grouping": "standard", "date": "DD.MM.YYYY", "currency": {"code": "PLN", "symbol": "zł", "position": "post", "space": true, "minor_units": 2}}},
+  "tr-TR": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD.MM.YYYY", "currency": {"code": "TRY", "symbol": "₺", "position": "pre", "space": false, "minor_units": 2}}},
+  "ja-JP": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "YYYY/MM/DD", "currency": {"code": "JPY", "symbol": "¥", "position": "pre", "space": false, "minor_units": 0}}},
+  "ko-KR": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "YYYY. MM. DD.", "currency": {"code": "KRW", "symbol": "₩", "position": "pre", "space": false, "minor_units": 0}}},
+  "zh-CN": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "YYYY/MM/DD", "currency": {"code": "CNY", "symbol": "¥", "position": "pre", "space": false, "minor_units": 2}}},
+  "id-ID": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "IDR", "symbol": "Rp", "position": "pre", "space": false, "minor_units": 2}}, "note": "Rupiah amounts are usually shown without decimals in practice."},
+  "vi-VN": {"direction": "ltr", "formats": {"decimal": ",", "group": ".", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "VND", "symbol": "₫", "position": "post", "space": true, "minor_units": 0}}},
+  "th-TH": {"direction": "ltr", "formats": {"decimal": ".", "group": ",", "grouping": "standard", "date": "DD/MM/YYYY", "currency": {"code": "THB", "symbol": "฿", "position": "pre", "space": false, "minor_units": 2}}, "note": "Buddhist Era years (Gregorian + 543) are common in Thai dates; confirm which calendar to use."},
+  "ar": {"direction": "rtl", "formats": null, "note": "Digit system (Arabic-Indic or Latin), separators and weekend vary by country; confirm with a native reviewer."},
+  "he": {"direction": "rtl", "formats": null, "note": "Right-to-left layout; confirm number, currency and date conventions with a native reviewer."},
+  "ur": {"direction": "rtl", "formats": null, "note": "Right-to-left Nastaliq script; confirm digit system and font coverage with a native reviewer."}
+ },
+ "cultural_review_dimensions": [
+  "Colour meanings in context (celebration, mourning, politics)",
+  "Gestures and body language shown on camera",
+  "Religious and national holidays near the publish date",
+  "Food, dress and imagery that may be sensitive",
+  "Humour, sarcasm and idioms that do not translate",
+  "Maps, borders and place names",
+  "Forms of address and formality level",
+  "Legal disclosure and advertising norms (verify per jurisdiction)",
+  "Accessibility expectations (captions, reading direction)",
+  "Avoid stereotypes: describe needs and contexts, not national character"
+ ]
+}
